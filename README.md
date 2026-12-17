@@ -2,86 +2,18 @@
 
 # Kristofers Solo
 
-**Software engineer · Rust / Python · Linux / Open Source**
+I’m a software engineer building backend services and developer tools in Rust and Python.
 
-I build Rust and Python libraries, developer tools, and backend services for
-Linux.
+I have a soft spot for open-source tools that do one thing well and fit into a shell pipeline.
 
 </div>
 
----
+## Things I’ve built
 
-## About
-
-I hold a **BSc in Computer Science** from the
-**University of Latvia**, specialising in software engineering.
-
-<table width="100%">
-<tr>
-<td valign="top" width="50%">
-
-### What I build
-
-- Rust and Python libraries
-- CLI and TUI applications
-- Backend services and APIs
-- Developer tooling and automation
-- Linux-focused software
-- Benchmarks and performance tooling
-
-</td>
-<td valign="top" width="50%">
-
-### What I care about
-
-- Clear, predictable APIs
-- Useful documentation
-- Open-source software
-- Good developer experience
-- Performance without unnecessary complexity
-- Tools that compose well with existing workflows
-
-</td>
-</tr>
-</table>
-
-## Stack
-
-<table>
-<tr>
-<td><strong>Languages</strong></td>
-<td>
-
-`Rust` `Python` `SQL` `Lua`
-
-</td>
-</tr>
-
-<tr>
-<td><strong>Frameworks</strong></td>
-<td>
-
-`Axum` `Django` `Leptos` `Bevy` `Ratatui`
-
-</td>
-</tr>
-
-<tr>
-<td><strong>Environment</strong></td>
-<td>
-
-`Linux` `Git` `Docker` `Bash` `Typst` `Neovim`
-
-</td>
-</tr>
-</table>
-
-## Currently
-
-I'm interested in **graduate and junior software engineering roles** involving
-Rust or Python, particularly in:
-
-`Backend Engineering` · `Developer Tooling` · `Open Source`
+- [mekle](https://github.com/kristoferssolo/mekle) finds projects on disk and lets you jump straight to them from your shell. The name comes from the Latvian *meklē*, meaning “search”.
+- [tvert](https://github.com/kristoferssolo/tvert) lets you capture and edit screenshots on Wayland.
+- [Traxor](https://github.com/kristoferssolo/traxor) brings Transmission to the terminal with Vim-style navigation and fuzzy search.
+- [Quiet Jira](https://github.com/kristoferssolo/quiet-jira) lets you double-click a word in a Jira description without accidentally opening the editor.
 
 <div align="center">
 
